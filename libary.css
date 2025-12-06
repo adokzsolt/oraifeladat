@@ -1,0 +1,59 @@
+legend{
+    text-align: center;
+}
+#addBookFS{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background-color: beige;
+    margin-right: 450px;
+    margin-left: 450px;
+    
+}
+body{
+    background-color: bisque;
+}
+#tagsId{
+    background-color: beige;
+    margin-right: 1450px;
+    
+}
+#searchId{
+    background-color: beige;
+    margin-right: 1450px;
+}
+#tagsCont:hover{
+    color: blue;
+}
+#romance:hover{
+    scale: 1.25;
+
+}
+#crime:hover{
+    scale: 1.25;
+
+}
+#fantasy:hover{
+    scale: 1.25;
+
+}
+#scifi:hover{
+    scale: 1.25;
+
+}
+#drama:hover{
+    scale: 1.25;
+
+}
+#button:hover{
+    scale: 1.10;
+
+}
+#test:hover{
+    scale: 1.25;
+
+}
+#searchBtn:hover{
+    scale: 1.10;
+
+}
